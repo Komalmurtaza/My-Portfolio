@@ -103,7 +103,7 @@ export const ProjectsSection = () => {
                 </div>
 
                 <div className="text-center mt-12">
-                    <a href="https://github.com/AymenAyub"
+                    <a href="https://github.com/Komalmurtaza/"
                     target="_blank"
                     className="cosmic-button w-fit flex items-center gap-2 mx-auto"
 
