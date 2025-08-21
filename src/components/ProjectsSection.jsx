@@ -36,8 +36,8 @@ const projects =[
         description:"Developed a modern, animated React portfolio to highlight my projects.Built with Tailwind CSS for responsiveness and smooth UI design,the portfolio also includes a dark mode toggle and a dynamic starry background for a creative and interactive user experience.",
         image:"portfolio.PNG",
         tags:["React", "Tailwind CSS"],
-        demoUrl:"#",
-        githubUrl:"#"
+        demoUrl:"https://my-portfolio-psi-three-79.vercel.app/",
+        githubUrl:"https://github.com/Komalmurtaza/My-Portfolio/"
     }
 
 
